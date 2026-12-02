@@ -18,5 +18,21 @@ recover)
 
 [Read the full incident report](INCIDENT_REPORT.md)
 
+
+### 2. Web Application Attack Investigation
+Investigated a web server access log for an online shop to find out who
+was attacking it and what they took.
+
+**Key findings:** three separate attacks in one day: a directory
+brute-force that downloaded an exposed 48 MB backup file, a login
+brute-force that broke into the admin panel and exported customer and
+order data, and a failed SQL injection attempt.
+
+**Skills:** Web log analysis, HTTP status codes, awk, grep, DNS
+verification, attack identification (brute-force, SQL injection),
+incident response
+
+[Read the full incident report](INCIDENT_REPORT_CASE2.md)
+
 ## Tools
 Linux / Bash • Git & GitHub • VS Code
